@@ -3,3 +3,13 @@ __pycache__/
 *.py[cod]
 /settings.tmp
 /settings.json
+*.onnx
+*.onnx.data
+*.model
+/asr/tokens.txt
+/asr/test_wavs/
+/asr/*.bin
+*.msix
+*.zip
+*.tar.bz2
+*.whl
